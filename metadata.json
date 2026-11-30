@@ -1,0 +1,6 @@
+{
+  "name": "Alba Dental Studio",
+  "description": "Studio perawatan gigi estetika, ortodonti, dan preventif berstandar rumah sakit di Jakarta & Tangerang dengan protokol bebas cemas dan sterilisasi Class-B.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
